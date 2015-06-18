@@ -1,7 +1,8 @@
 Welcome to the BuyMeCoffee wiki!
-tutorial links...
+-- tutorial links...
 ____________________________________________________________
 
+https://thinkster.io/a-better-way-to-learn-angularjs/
 https://thinkster.io/learn-to-build-realtime-webapps/
 http://www.microsoftvirtualacademy.com/training-courses/introduction-to-angularjs
 http://campus.codeschool.com/courses/shaping-up-with-angular-js/intro
